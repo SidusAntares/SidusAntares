@@ -16,8 +16,8 @@ jobs:
     steps:
       - uses: lowlighter/metrics@latest
         with:
-          token: ${{ secrets.METRICS_TOKEN }}
+          token: ${{ github.token }}
           user: SidusAntares
           template: classic
           base: header, activity, community, repositories, metadata
-          config_timezone: Asia/Xian
+          config_timezone: Asia/Shanghai
